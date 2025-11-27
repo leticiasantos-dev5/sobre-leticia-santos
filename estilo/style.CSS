@@ -1,0 +1,361 @@
+@charset "UTF-8";
+
+/*import do gogle fonts*/
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*import do da.font*/
+@font-face {
+    font-family: 'Candy' ;
+    src: url('../fonte/Candy.otf') format('opentype');
+    font-family: normal;
+}
+
+
+
+
+:root { /*paletas e fontes padroes*/
+    --cor0: #9AA29C;
+    --cor1: #F4879A;
+    --cor2: #6E4070;
+    --cor3: #F54B68; 
+    --cor4: #1C1617;
+    --cor5r: #483149;
+     --cor6r: #2c222c;
+
+    --fonte-padrao: Arial, Verdana, Helvetica, sans-serif;
+    --fonte-corpo: "Roboto", sans-serif;
+    --font-titulo: 'Candy' , cursive;
+
+
+}
+
+* { /* configuração global*/
+    margin: 0px;
+    padding: 0px;
+
+}
+
+body {
+    font-family: var(--fonte-padrao);
+    background-color: var(--cor0);
+}
+
+header {
+    padding: 30px;
+    padding-left: 15px;
+    padding-right: 15px;
+    background-image: linear-gradient(to bottom, var(--cor2), var(--cor5r), var(--cor6r));
+    color: white;
+    margin: auto;
+    text-align: center;
+    font-family: var(--fonte-corpo);
+    font-style: bold;
+    min-width: 150px;
+    border-radius: 10px 10px 0px 0px;
+
+}
+
+
+header > h1 {
+    font-size: 35px;
+    font-family: var(--fonte-corpo);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.495);
+
+}
+
+header > p {
+    font-family: var(--fonte-corpo);
+    padding: 15px;
+    font-size: 20px;
+}
+
+
+nav {
+    background-color: var(--cor5r);
+    padding: 10px;
+    box-shadow: 4px 13px 9px 7px rgba(0, 0, 0, 0.455);
+    display: flex;
+    flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha se não couberem */
+    justify-content: space-around;
+}
+
+nav > a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin: 5px;
+    font-family: var(--fonte-corpo);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+    white-space: nowrap; /* Evita que o texto do link quebre em várias linhas */
+    flex-grow: 1; /* Permite que os links cresçam para preencher o espaço disponível */
+    text-align: center;
+    /* Adicionado para garantir que o tamanho mínimo do link não o faça quebrar antes do necessário */
+    min-width: fit-content; 
+}
+
+nav > a:hover {
+    background-color: var(--cor3);
+    transition: 0.5s;
+    text-decoration: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bolder;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Novo: Media Query para telas menores */
+@media screen and (max-width: 600px) {
+    nav {
+        /* flex-direction: column; <--- REMOVIDO PARA MANTÊ-LOS LADO A LADO */
+        /* align-items: stretch;  <--- REMOVIDO */
+        justify-content: center; /* Novo: Centraliza os links quando eles quebram em várias linhas */
+        padding: 5px;
+    }
+
+    nav > a {
+        padding: 8px 12px; /* Novo: Ajusta o padding para ser um pouco menor em telas pequenas */
+        margin: 3px; /* Novo: Ajusta a margem para espaçamento mais compacto */
+        font-size: 0.9em; /* Novo: Diminui um pouco a fonte para caber mais */
+    }
+}
+main {
+    background-color: white;
+    padding: 10px 10px 10px 10px;
+    min-width: 300px;
+    max-width: 1000px ;
+    margin: auto;
+    border-bottom: 30px;
+    border-radius: 0px 0px 10px 10px;
+    padding: 30px;
+    box-shadow: 10px 8px 10px 9px rgba(0, 0, 0, 0.507);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+        
+    }
+
+   /* Estilos existentes para main h1 */
+main h1 {
+    font-family: var(--fonte-padrao);
+    padding: 8px;
+    font-size: 30px; /* Tamanho padrão para telas maiores */
+    font-weight: bold;
+    text-align: justify;
+    background-color: var(--cor1);
+    color: white;
+    background-image: linear-gradient(to right, #f54b67 10%, #f7677fb7 50%, #f47e9100 60%);
+    margin: auto;
+    box-shadow: 0px 0px 0px black;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.292);
+    text-indent: 0.3em;
+    min-width: 300px;
+    max-width: 1000px;
+}
+
+/* NOVO: Media Query para telas menores */
+@media screen and (max-width: 600px) {
+    main h1 {
+        font-size: 24px; /* Aumentado de 20px para 24px para telas pequenas */
+        padding: 5px; /* Reduz um pouco o padding */
+    }
+}
+
+    main h2{
+        font-family: var(--font-titulo);
+        padding: 15px;
+        font-size: 30px;
+        text-align: justify;
+        color: var(--cor5r);
+        text-indent: 1em;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.181);
+      
+        
+    }
+
+    .universidadelink{
+        color: black;
+        text-decoration: underline;
+    }
+
+   
+
+     main h3 {font-family: var(--font-titulo);
+        padding: 15px;
+        font-size: 25px;
+        text-align: justify;
+        color: var(--cor5r);
+        text-indent: 0.5em;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.181);
+      }
+        
+        
+    
+
+    .titulo-especial {
+    text-align: center;
+    font-size: 32px;
+    color: var(--cor6r); 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+
+   
+
+}
+
+    main p {
+        font-family: var(--fonte-corpo);
+        text-align: justify;
+        text-indent: 30px;
+        padding: 10px;
+        line-height: 30px;
+        font-size: 18px;
+        padding-left: 1px;
+        padding-right: 2px;
+        padding-top: 15px;
+    }
+
+    .especial-p{
+        padding-top: -10px;
+    }
+
+    
+    
+
+
+    li{ font-family: var(--fonte-corpo);
+    text-align: justify;
+    text-indent: 14px;
+    padding: 5px;
+    line-height: 28px;
+    font-size: 16px;
+    padding-left: -5px;
+    padding-right: 5px;
+    padding-top: -2px;
+    list-style-type: none;
+    
+
+    }
+
+    
+
+    .li-especial {
+        background-color: #9aa29c90;
+        border-left: 10px;
+        padding: 10px;
+        border-radius: 10px 10px, ;
+         text-indent: 0.1px;
+        
+    }
+
+    .li-especial1 {
+         background-color: #9aa29c90;
+        border-left: 10px;
+        padding: 10px;
+        text-indent: 0.1px;
+
+        
+    }
+
+    .li-especial2 {
+         background-color: #9aa29c90;
+        border-left: 10px;
+        padding: 10px;
+        text-indent: 0.1px;
+        
+    }
+
+    .marcacao{
+        background-color: #F4879A;
+        border-radius: 1px;
+        padding: 2px 5px
+       
+        
+    }
+
+    li > a{
+       
+        border-radius: 1px;
+        text-decoration: none;
+        text-align: left;
+
+        background-color: var(--cor5r);
+        padding: 3px;
+        border-radius: 10px;
+        padding: 5px;
+      
+    
+    }
+
+    strong {
+        padding: 10px;
+    }
+    
+
+    li a {
+    color: rgb(0, 0, 0);
+    font-weight: bolder;
+    text-decoration: none;
+
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin: auto;
+    font-family: var(--fonte-corpo);
+    border-radius: 10px;
+    padding: 8px;
+   
+    
+
+}
+    li a:hover {
+    
+
+    background-color: var(--cor3);
+    transition: 0.5s;
+    text-decoration: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bolder;
+    padding: 5px;
+    
+
+}
+    
+picture img {
+    max-width: 400px; /* Aumentando a largura máxima da imagem */
+    height: auto; /* Mantém a proporção da imagem */
+    display: block; /* Garante que a imagem se comporte como bloco */
+    margin: 0 auto; /* Centraliza a imagem horizontalmente */
+  
+        margin: -80px auto;
+     
+}
+
+
+
+footer {
+     background-image: linear-gradient(to bottom, var(--cor2), var(--cor5r), var(--cor6r));
+    color: white;
+    text-align: center;
+    font-size: 0.9em;
+    padding: 5px;
+    
+}
+
+footer a {
+    color: white;
+    font-weight: bolder;
+    text-decoration: none;
+
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: var(--cor1);
+    text-align: bold;
+
+}
+    
+
+ 
+
+
